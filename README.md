@@ -1,4 +1,4 @@
-# VLM_Decoder_InternVL3_5
+# VLM_Dec_InternVL3_5
 
 **InternVL3.5 2B fine-tuned on synthetic VQA - tensor test and convergence (PAI-SG VLM/VLA Wave 1)**
 
